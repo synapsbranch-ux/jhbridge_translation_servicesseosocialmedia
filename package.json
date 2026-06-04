@@ -1,0 +1,32 @@
+{
+  "name": "jhbridge-remotion-videos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JHBRIDGE faceless motion-graphic videos built with Remotion (niche-first language & culture content).",
+  "type": "module",
+  "scripts": {
+    "studio": "remotion studio",
+    "dev": "remotion studio",
+    "build:audio": "node scripts/generate-audio.mjs",
+    "render": "remotion render HaitianCreoleNotBrokenFrench out/haitian-creole-not-broken-french.mp4",
+    "render:creole": "remotion render HaitianCreoleNotBrokenFrench out/haitian-creole-not-broken-french.mp4",
+    "still": "remotion still HaitianCreoleNotBrokenFrench out/preview.png --frame=120",
+    "typecheck": "tsc --noEmit",
+    "upgrade": "remotion upgrade"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.471",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "4.0.471"
+  },
+  "devDependencies": {
+    "@remotion/bundler": "4.0.471",
+    "@remotion/renderer": "4.0.471",
+    "@strudel/core": "1.1.0",
+    "@strudel/mini": "1.1.0",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "typescript": "5.6.3"
+  }
+}
