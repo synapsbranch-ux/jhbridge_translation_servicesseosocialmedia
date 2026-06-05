@@ -8,9 +8,13 @@
     "studio": "remotion studio",
     "dev": "remotion studio",
     "build:audio": "node scripts/generate-audio.mjs",
+    "build:audio:google-translate": "node scripts/generate-audio-google-translate.mjs",
+    "build:audio:all": "node scripts/generate-audio.mjs && node scripts/generate-audio-google-translate.mjs",
     "render": "remotion render HaitianCreoleNotBrokenFrench out/haitian-creole-not-broken-french.mp4",
     "render:creole": "remotion render HaitianCreoleNotBrokenFrench out/haitian-creole-not-broken-french.mp4",
+    "render:google-translate": "remotion render GoogleTranslateHaitianCreole out/google-translate-haitian-creole.mp4",
     "still": "remotion still HaitianCreoleNotBrokenFrench out/preview.png --frame=120",
+    "still:google-translate": "remotion still GoogleTranslateHaitianCreole out/google-translate-preview.png --frame=120",
     "typecheck": "tsc --noEmit",
     "upgrade": "remotion upgrade"
   },
